@@ -1,0 +1,23 @@
+# Começar Digital
+
+> Agência de tráfego pago e agentes de IA. Anúncios no Google e na Meta trazem o cliente; agentes de IA respondem, qualificam e acompanham até a venda. Atendimento pelo WhatsApp (51) 99174-0512, Segunda a sexta, 9h às 18h (horário de Brasília).
+
+## Páginas
+
+- [Início](https://comecardigital.com/): o que a agência faz e como funciona
+- [Sobre](https://comecardigital.com/sobre): quem é e como trabalha
+- [Guia de anúncios e IA](https://comecardigital.com/guia-anuncios-ia)
+- [Contato](https://comecardigital.com/contato)
+- [Blog](https://comecardigital.com/blog/)
+
+## Artigos
+
+- [Leads da Meta que não respondem no WhatsApp: onde o contato se perde](https://comecardigital.com/blog/leads-meta-nao-respondem-whatsapp): Leads da Meta que não respondem no WhatsApp? Veja onde o contato se perde, do formulário à primeira mensagem, e o que ajustar antes de mexer na campanha.
+- [Quanto investir em anúncios em 2027? Como montar a verba a partir da venda](https://comecardigital.com/blog/quanto-investir-em-anuncios): Quanto investir em anúncios em 2027? Veja como calcular a verba pela meta de vendas, testar com limite e saber a hora de aumentar ou pausar a campanha.
+- [Como escolher uma agência de tráfego pago: 9 perguntas antes de contratar](https://comecardigital.com/blog/como-escolher-agencia-de-trafego-pago): Vai contratar uma agência de tráfego pago? Veja 9 perguntas sobre contas, verba, relatórios e atendimento para comparar propostas e evitar surpresas.
+- [IA para empresas: onde começar e como medir o resultado](https://comecardigital.com/blog/ia-para-empresas-onde-comecar): Como escolher um primeiro projeto de IA, testar com escopo limitado, medir tempo e custo e decidir entre ampliar, ajustar ou encerrar.
+- [Como gerar leads qualificados para uma empresa que já vende](https://comecardigital.com/blog/como-gerar-leads-qualificados): Sua empresa já vende, mas os contatos do anúncio não avançam? Veja como definir leads qualificados, medir CPL, CAC e ROAS e corrigir o funil com dados reais.
+- [Quanto custa anunciar no Google Ads?](https://comecardigital.com/blog/quanto-custa-anunciar-no-google-ads): Não existe um valor fixo: o custo por clique varia conforme segmento, concorrência e qualidade do anúncio. Entenda o que realmente define o seu investimento.
+- [Inteligência artificial no atendimento: onde começa o ganho real](https://comecardigital.com/blog/inteligencia-artificial-no-atendimento): IA não substitui estratégia, mas resolve trabalho repetitivo. Veja as frentes em que a automação gera resultado concreto no atendimento.
+- [SEO para empresas: por onde começar sem depender de sorte](https://comecardigital.com/blog/seo-para-empresas-por-onde-comecar): SEO é um trabalho contínuo de estrutura, conteúdo e clareza. Veja os primeiros passos para aparecer nas buscas com consistência.
+- [Meta Ads: como estruturar campanhas que geram vendas](https://comecardigital.com/blog/meta-ads-estrutura-de-campanhas): Estrutura enxuta, criativos claros e acompanhamento do que acontece depois do clique: o que sustenta campanhas no Meta.
