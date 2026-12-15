@@ -12,6 +12,7 @@
 
 ## Artigos
 
+- [O WhatsApp voltou a cobrar pelo seu atendimento: a conta que a sua empresa precisa fazer](https://comecardigital.com/blog/cobranca-whatsapp-business-api): Desde 1º de outubro de 2026, a API do WhatsApp cobra mensagens de serviço acima da franquia. Veja o que mudou, quem paga e como calcular o custo.
 - [O AI Max do Google Ads pode estar gastando seu dinheiro em buscas que você nunca escolheu](https://comecardigital.com/blog/ai-max-google-ads): O AI Max amplia as buscas, reescreve anúncios e troca a página de destino. Veja o que ele faz, quando vale ligar e como auditar sua conta em 30 minutos.
 - [Seu anúncio vai aparecer dentro da resposta da IA do Google: prepare a conta antes de pagar para aprender](https://comecardigital.com/blog/anuncios-modo-ia-google): Os anúncios no Modo IA e nos AI Overviews do Google estão chegando ao Brasil. Veja como funcionam, o que você não controla e como preparar a conta.
 - [Anunciar no ChatGPT: por que tantas empresas vão queimar verba no começo](https://comecardigital.com/blog/anunciar-no-chatgpt): Anunciar no ChatGPT já é possível no Brasil. Veja como funciona, o que a OpenAI permite e o que preparar antes para não pagar caro pelo aprendizado.
