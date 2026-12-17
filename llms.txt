@@ -12,6 +12,7 @@
 
 ## Artigos
 
+- [Trocar o público não vai salvar sua campanha no Meta Ads: o problema é o criativo](https://comecardigital.com/blog/criativos-meta-ads): Na Meta, a entrega ficou mais automática e o criativo passou a fazer o papel da segmentação. Veja como planejar, produzir e testar anúncios que vendem.
 - [O Google está respondendo no lugar do seu site: o que fazer quando os cliques somem](https://comecardigital.com/blog/ai-overviews-queda-de-cliques): Com os resumos de IA no Google, menos gente clica nos sites. Veja o que os dados mostram, como medir o impacto no seu e o que ajustar no conteúdo.
 - [O WhatsApp voltou a cobrar pelo seu atendimento: a conta que a sua empresa precisa fazer](https://comecardigital.com/blog/cobranca-whatsapp-business-api): Desde 1º de outubro de 2026, a API do WhatsApp cobra mensagens de serviço acima da franquia. Veja o que mudou, quem paga e como calcular o custo.
 - [O AI Max do Google Ads pode estar gastando seu dinheiro em buscas que você nunca escolheu](https://comecardigital.com/blog/ai-max-google-ads): O AI Max amplia as buscas, reescreve anúncios e troca a página de destino. Veja o que ele faz, quando vale ligar e como auditar sua conta em 30 minutos.
